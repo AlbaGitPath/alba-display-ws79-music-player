@@ -1,3 +1,39 @@
+<a id="alba-index"></a>
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🎧　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>ALBA　 /　 🌙  МАСТЕРСКАЯ ЭКРАНОВ　 /　 ТОМ 17</sub></p>
+
+<h1 align="center">Музыка на Raspberry Pi</h1>
+
+<p align="center"><i>Диски, USB и интернет-радио на сенсорном экране</i></p>
+
+> 💌 **На полях**  
+> Соберу мини-плейлист из трёх источников. Одну песню с диска, вторую с флешки, а третью пусть выберет радио.
+
+### 🎀 Куда заглянуть
+
+| Лист | Закладка | Что здесь искать |
+| :---: | :--- | :--- |
+| 01 | **[Requirements](#requirements)** | Оборудование |
+| 02 | **[Installation Steps](#installation-steps)** | Установка |
+| 03 | **[CD-ROM Track database](#cd-rom-track-database)** | Имена дорожек на дисках |
+
+<details>
+<summary><b>💡 Маленькая саунд-проверка</b></summary>
+
+1. Сверь список оборудования для Pi 4 или 5.
+2. Попробуй каждый доступный источник.
+3. Отметь, легко ли прочитать название трека на расстоянии.
+
+</details>
+
+📎 **Оригинал**　[↗ ChrisAnd1998/rpimusicplayer](https://github.com/ChrisAnd1998/rpimusicplayer)　 ·　 Ниже сохранено руководство авторов.[^alba-notes]
+
+---
+
+<a id="alba-original"></a>
+
 # Raspberry Pi Music Player with Touchscreen Interface
 
 This project sets up a Raspberry Pi 4 or 5 as a music player with a touchscreen interface.  
@@ -22,6 +58,9 @@ Follow the steps below to install and configure your system.
 - **USB Dock (Optional)**
 - **InnoMaker Raspberry Pi HIFI DAC HAT PCM5122**  
   (Optional HIFI DAC Audio Card Expansion Board for improved audio quality)
+
+
+<p align="right"><sub>✦　02　 /　 <a href="#alba-index">к закладкам ↑</a></sub></p>
 
 ## Installation Steps
 
@@ -293,3 +332,14 @@ if __name__ == "__main__":
 ```
 
 Now copy this **cddb.db** (2.3 GB) to /var/www/html
+
+
+---
+
+<p align="center">✧　 ·　 ˚　　☾　　⋆　　🎧　　⋆　　☽　　˚　 ·　 ✧</p>
+
+<p align="center"><sub>АЛЬБА　 ·　 Музыка на Raspberry Pi　 ·　 КОНЕЦ ЗАПИСИ</sub></p>
+
+[📖 Оглавление](#alba-index)　 ·　 [↑ Начало руководства](#alba-original)　 ·　 [↗ ChrisAnd1998/rpimusicplayer](https://github.com/ChrisAnd1998/rpimusicplayer)
+
+[^alba-notes]: Русская страница с закладками подготовлена для этого форка. Код, лицензия и условия использования остаются у исходного проекта. Идея на полях — предложение для пробы.
